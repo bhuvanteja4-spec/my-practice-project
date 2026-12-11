@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Earth Login Experience</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Controls the transition without JavaScript -->
+    <input type="checkbox" id="open-login">
+
+    <!-- SPACE BACKGROUND -->
+    <div class="space">
+
+        <div class="stars"></div>
+        <div class="stars stars-two"></div>
+
+        <!-- EARTH SCREEN -->
+        <section class="earth-screen">
+
+            <div class="heading">
+                <h1>WELCOME TO EARTH</h1>
+                <p>Explore beyond boundaries</p>
+            </div>
+
+            <label for="open-login" class="earth-button">
+                <div class="earth">
+                    <div class="earth-texture"></div>
+                    <div class="earth-shading"></div>
+                    <div class="atmosphere"></div>
+                </div>
+            </label>
+
+            <p class="click-text">
+                CLICK THE EARTH TO CONTINUE
+            </p>
+
+        </section>
+
+        <!-- LOGIN SCREEN -->
+        <section class="login-screen">
+
+            <div class="login-card">
+
+                <div class="logo">✦</div>
+
+                <h1>Welcome Back</h1>
+
+                <p class="subtitle">
+                    Sign in to continue your journey
+                </p>
+
+                <form action="#" method="get">
+
+                    <div class="input-group">
+                        <label>Email Address</label>
+                        <input
+                            type="email"
+                            placeholder="Enter your email"
+                            required
+                        >
+                    </div>
+
+                    <div class="input-group">
+                        <label>Password</label>
+                        <input
+                            type="password"
+                            placeholder="Enter your password"
+                            required
+                        >
+                    </div>
+
+                    <div class="options">
+                        <label class="remember">
+                            <input type="checkbox">
+                            Remember me
+                        </label>
+
+                        <a href="#">Forgot password?</a>
+                    </div>
+
+                    <button type="submit">
+                        Sign In
+                    </button>
+
+                </form>
+
+                <p class="signup">
+                    Don't have an account?
+                    <a href="#">Create account</a>
+                </p>
+
+                <label for="open-login" class="back">
+                    ← Back to Earth
+                </label>
+
+            </div>
+
+        </section>
+
+    </div>
+
+</body>
+</html>
